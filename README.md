@@ -15,6 +15,12 @@ The live link above is published by GitHub Pages from the `gh-pages` branch
 (which holds the contents of `site/` at its root). To update it after a rebuild,
 copy the new `site/` contents onto the `gh-pages` branch and push.
 
+Default 30-year and 15-year rates come from the Freddie Mac PMMS weekly
+averages (`FRED_RATES` in `project/app/app.jsx`). The
+`.github/workflows/update-mortgage-rates.yml` workflow refreshes those rates
+on Thursdays and Fridays (and on demand), rebuilds `site/`, and publishes
+`gh-pages`.
+
 ## Live build
 
 The ready-to-ship site is in [`site/`](site/):
