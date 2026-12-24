@@ -6,7 +6,7 @@ const { Field, MoneyInput, NumInput, CostRow, YearSelect, Choice, IcCal, IcPin, 
 const BRACKETS = [10, 12, 22, 24, 32, 35, 37];
 const HAR_SEARCH_URL = "https://www.har.com/idx/mls/search?sitetype=aws&cid=657148&mlsorgid=1&allmls=n&for_sale=1";
 // Freddie Mac PMMS weekly averages — update weekly. FRED: MORTGAGE30US / MORTGAGE15US
-const FRED_RATES = { thirty: 7.15, fifteen: 6.55, asOf: "Dec 17, 2026" };
+const FRED_RATES = { thirty: 7.21, fifteen: 6.59, asOf: "Dec 24, 2026" };
 const FRED_URL = "https://fred.stlouisfed.org/series/MORTGAGE30US";
 
 const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
